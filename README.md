@@ -62,11 +62,16 @@ Beginner-friendly, word-by-word explained notes covering:
 - CMD vs ENTRYPOINT, build caching, `.dockerignore`
 - Volumes & bind mounts (data persistence)
 - Docker networking (default bridge vs custom networks)
+- Docker Compose — multi-container apps, `.env` files, healthchecks, `depends_on`
+- Restart policies & troubleshooting (exit code 137, memory pressure, `docker stats`)
+- Scaling services & Docker labels
+- Multi-stage builds — shrinking images from 1GB+ down to ~130MB
+- Docker Hub — tagging, pushing, pulling, `v1` vs `latest`, digests
+- Image best practices — non-root users, minimal base images (Alpine)
+- Real end-to-end project: Dockerizing a Flask + Postgres app and shipping it to Docker Hub
 
 📘 [Docker Master Cheat Sheet](./Docker/docker-master-cheatsheet.md) — full explanations, from basics
 📋 [Docker Commands Table](./Docker/docker-commands-table.md) — quick command reference
-📅 Day-by-day notes: [Day 29](./Docker/day-29-notes.md) · [Day 30](./Docker/day-30-notes.md) · [Day 31](./Docker/day-31-notes.md) · [Day 32](./Docker/day-32-notes.md)
+📅 Day-by-day notes: [Day 29](./Docker/day-29-notes.md) · [Day 30](./Docker/day-30-notes.md) · [Day 31](./Docker/day-31-notes.md) · [Day 32](./Docker/day-32-notes.md) · [Day 33 (Compose Basics)](./Docker/day-33-notes.md) · [Day 34 (Compose Real-World)](./Docker/day-34-notes.md) · [Day 35 (Multi-Stage & Docker Hub)](./Docker/day-35-notes.md) · [Day 36 (Full Project + Ship)](./Docker/day-36-notes.md) · [Day 37 (Revision)](./Docker/day-37-notes.md)
 
 Location: [Docker/](./Docker/)
-
----
