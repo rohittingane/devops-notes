@@ -75,3 +75,173 @@ Beginner-friendly, word-by-word explained notes covering:
 📅 Day-by-day notes: [Day 29](./Docker/day-29-notes.md) · [Day 30](./Docker/day-30-notes.md) · [Day 31](./Docker/day-31-notes.md) · [Day 32](./Docker/day-32-notes.md) · [Day 33 (Compose Basics)](./Docker/day-33-notes.md) · [Day 34 (Compose Real-World)](./Docker/day-34-notes.md) · [Day 35 (Multi-Stage & Docker Hub)](./Docker/day-35-notes.md) · [Day 36 (Full Project + Ship)](./Docker/day-36-notes.md) · [Day 37 (Revision)](./Docker/day-37-notes.md)
 
 Location: [Docker/](./Docker/)
+
+---
+
+## 🌐 Networking
+
+Beginner-friendly, word-by-word explained notes covering:
+
+- Networking fundamentals (IP, ports, protocols, OSI/TCP-IP)
+- DNS, subnets, CIDR and how traffic flows
+- Hands-on checks with ping, curl, dig, ss, traceroute
+- Troubleshooting connectivity step by step
+
+📘 [Networking Master Cheat Sheet](Networking/Networking-Master-Cheat-Sheet.md) — full explanations, from basics
+📋 [Networking Commands Table](Networking/Networking-Commands-Table.md) — quick command reference
+
+**Location:** `Networking/`
+
+---
+
+## ⚙️ CI/CD & GitHub Actions
+
+Beginner-friendly, word-by-word explained notes covering:
+
+- YAML basics and what CI/CD means
+- Workflows, triggers, matrix builds
+- GitHub-hosted vs self-hosted runners
+- Jobs, steps, env vars, conditionals
+- Secrets, artifacts and running tests in CI
+- Docker build & push in pipelines
+- Reusable workflows and composite actions
+- Advanced triggers (PR events, cron) and an end-to-end pipeline
+- DevSecOps — adding security scans to the pipeline
+
+📘 [CI/CD Master Cheat Sheet](CI-CD/CI-CD-Master-Cheat-Sheet.md) — full explanations, from basics
+📋 [CI/CD Commands Table](CI-CD/CI-CD-Commands-Table.md) — quick syntax reference
+
+**Location:** `CI-CD/`
+
+---
+
+## ☸️ Kubernetes
+
+Beginner-friendly, word-by-word explained notes covering:
+
+- Architecture and cluster setup
+- Manifests, Pods, Namespaces, Deployments
+- Services, ConfigMaps and Secrets
+- PV / PVC and StatefulSets
+- Resource requests/limits and probes
+- Metrics Server and HPA
+- Real project: WordPress + MySQL on Kubernetes
+
+📘 [Kubernetes Master Cheat Sheet](Kubernetes/Kubernetes-Master-Cheat-Sheet.md) — full explanations, from basics
+📋 [Kubernetes Commands Table](Kubernetes/Kubernetes-Commands-Table.md) — quick kubectl reference
+
+**Location:** `Kubernetes/`
+
+---
+
+## 🏗️ Terraform
+
+Beginner-friendly, word-by-word explained notes covering:
+
+- Infrastructure as Code and your first AWS resources
+- Providers, resources, dependencies
+- Variables, outputs, data sources, expressions
+- State management and remote backends
+- Modules, EKS with modules
+- Workspaces and multi-environment setup
+
+📘 [Terraform Master Cheat Sheet](Terraform/Terraform-Master-Cheat-Sheet.md) — full explanations, from basics
+📋 [Terraform Commands Table](Terraform/Terraform-Commands-Table.md) — quick command reference
+
+**Location:** `Terraform/`
+
+---
+
+## 🤖 Ansible
+
+Beginner-friendly, word-by-word explained notes covering:
+
+- Inventory and ad-hoc commands
+- Playbooks and modules
+- Variables, facts, conditionals, loops
+- Roles, Galaxy, templates, Vault
+- Project: automating Docker and Nginx deployment
+
+📘 [Ansible Master Cheat Sheet](Ansible/Ansible-Master-Cheat-Sheet.md) — full explanations, from basics
+📋 [Ansible Commands Table](Ansible/Ansible-Commands-Table.md) — quick reference
+
+**Location:** `Ansible/`
+
+---
+
+## 📈 Observability
+
+Beginner-friendly, word-by-word explained notes covering:
+
+- Metrics, logs and traces
+- Prometheus and PromQL
+- Node Exporter, cAdvisor, Grafana dashboards
+- Loki and Promtail for logs
+- OpenTelemetry and alerting
+- Full observability stack with Docker Compose
+
+📘 [Observability Master Cheat Sheet](Observability/Observability-Master-Cheat-Sheet.md) — full explanations, from basics
+📋 [Observability Commands Table](Observability/Observability-Commands-Table.md) — quick reference
+
+**Location:** `Observability/`
+
+---
+
+## ⛵ Helm
+
+Beginner-friendly, word-by-word explained notes covering:
+
+- Charts, values, templates and releases
+- Creating a custom Helm chart
+- Multi-environment deployments and CI/CD with Helm
+
+📘 [Helm Master Cheat Sheet](Helm/Helm-Master-Cheat-Sheet.md) — full explanations, from basics
+📋 [Helm Commands Table](Helm/Helm-Commands-Table.md) — quick command reference
+
+**Location:** `Helm/`
+
+---
+
+## ☁️ Amazon EKS
+
+Beginner-friendly, word-by-word explained notes covering:
+
+- EKS cluster provisioning with Terraform
+- Networking with Gateway API
+- Persistent storage on EKS
+- Production deployment project
+
+📘 [EKS Master Cheat Sheet](EKS/EKS-Master-Cheat-Sheet.md) — full explanations, from basics
+📋 [EKS Commands Table](EKS/EKS-Commands-Table.md) — quick command reference
+
+**Location:** `EKS/`
+
+---
+
+## 🔁 GitOps & ArgoCD
+
+Beginner-friendly, word-by-word explained notes covering:
+
+- GitOps principles and ArgoCD basics
+- Sync strategies, rollbacks, multi-app management
+- Project: end-to-end GitOps CI/CD pipeline
+
+📘 [GitOps & ArgoCD Master Cheat Sheet](GitOps-ArgoCD/GitOps-ArgoCD-Master-Cheat-Sheet.md) — full explanations, from basics
+📋 [GitOps & ArgoCD Commands Table](GitOps-ArgoCD/GitOps-ArgoCD-Commands-Table.md) — quick reference
+
+**Location:** `GitOps-ArgoCD/`
+
+---
+
+## 🧠 AI for DevOps
+
+Beginner-friendly, word-by-word explained notes covering:
+
+- Agentic AI for DevOps
+- Multi-tool agents, MCP, CI/CD analyzer
+- Production AI agents and AIOps
+
+📘 [AI-DevOps Master Cheat Sheet](AI-DevOps/AI-DevOps-Master-Cheat-Sheet.md) — full explanations, from basics
+📋 [AI-DevOps Commands Table](AI-DevOps/AI-DevOps-Commands-Table.md) — quick reference
+
+**Location:** `AI-DevOps/`
