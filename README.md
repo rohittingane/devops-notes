@@ -90,6 +90,8 @@ Beginner-friendly, word-by-word explained notes covering:
 📘 [Networking Master Cheat Sheet](Networking/Networking-Master-Cheat-Sheet.md) — full explanations, from basics
 📋 [Networking Commands Table](Networking/Networking-Commands-Table.md) — quick command reference
 
+📅 Day-by-day notes (with screenshots): [Day 14](Networking/day-14-notes.md) · [Day 15](Networking/day-15-notes.md)
+
 **Location:** `Networking/`
 
 ---
@@ -111,6 +113,8 @@ Beginner-friendly, word-by-word explained notes covering:
 📘 [CI/CD Master Cheat Sheet](CI-CD/CI-CD-Master-Cheat-Sheet.md) — full explanations, from basics
 📋 [CI/CD Commands Table](CI-CD/CI-CD-Commands-Table.md) — quick syntax reference
 
+📅 Day-by-day notes (with screenshots): [Day 38](CI-CD/day-38-notes.md) · [Day 39](CI-CD/day-39-notes.md) · [Day 40](CI-CD/day-40-notes.md) · [Day 41](CI-CD/day-41-notes.md) · [Day 42](CI-CD/day-42-notes.md) · [Day 43](CI-CD/day-43-notes.md) · [Day 44](CI-CD/day-44-notes.md) · [Day 45](CI-CD/day-45-notes.md) · [Day 46](CI-CD/day-46-notes.md) · [Day 47](CI-CD/day-47-notes.md) · [Day 48](CI-CD/day-48-notes.md) · [Day 49](CI-CD/day-49-notes.md)
+
 **Location:** `CI-CD/`
 
 ---
@@ -130,6 +134,8 @@ Beginner-friendly, word-by-word explained notes covering:
 📘 [Kubernetes Master Cheat Sheet](Kubernetes/Kubernetes-Master-Cheat-Sheet.md) — full explanations, from basics
 📋 [Kubernetes Commands Table](Kubernetes/Kubernetes-Commands-Table.md) — quick kubectl reference
 
+📅 Day-by-day notes (with screenshots): [Day 50](Kubernetes/day-50-notes.md) · [Day 51](Kubernetes/day-51-notes.md) · [Day 52](Kubernetes/day-52-notes.md) · [Day 53](Kubernetes/day-53-notes.md) · [Day 54](Kubernetes/day-54-notes.md) · [Day 55](Kubernetes/day-55-notes.md) · [Day 56](Kubernetes/day-56-notes.md) · [Day 57](Kubernetes/day-57-notes.md) · [Day 58](Kubernetes/day-58-notes.md) · [Day 59](Kubernetes/day-59-notes.md) · [Day 60](Kubernetes/day-60-notes.md)
+
 **Location:** `Kubernetes/`
 
 ---
@@ -148,6 +154,8 @@ Beginner-friendly, word-by-word explained notes covering:
 📘 [Terraform Master Cheat Sheet](Terraform/Terraform-Master-Cheat-Sheet.md) — full explanations, from basics
 📋 [Terraform Commands Table](Terraform/Terraform-Commands-Table.md) — quick command reference
 
+📅 Day-by-day notes (with screenshots): [Day 61](Terraform/day-61-notes.md) · [Day 62](Terraform/day-62-notes.md) · [Day 63](Terraform/day-63-notes.md) · [Day 64](Terraform/day-64-notes.md) · [Day 65](Terraform/day-65-notes.md) · [Day 66](Terraform/day-66-notes.md) · [Day 67](Terraform/day-67-notes.md)
+
 **Location:** `Terraform/`
 
 ---
@@ -164,6 +172,8 @@ Beginner-friendly, word-by-word explained notes covering:
 
 📘 [Ansible Master Cheat Sheet](Ansible/Ansible-Master-Cheat-Sheet.md) — full explanations, from basics
 📋 [Ansible Commands Table](Ansible/Ansible-Commands-Table.md) — quick reference
+
+📅 Day-by-day notes (with screenshots): [Day 68](Ansible/day-68-notes.md) · [Day 69](Ansible/day-69-notes.md) · [Day 70](Ansible/day-70-notes.md) · [Day 71](Ansible/day-71-notes.md) · [Day 72](Ansible/day-72-notes.md)
 
 **Location:** `Ansible/`
 
@@ -182,6 +192,8 @@ Beginner-friendly, word-by-word explained notes covering:
 
 📘 [Observability Master Cheat Sheet](Observability/Observability-Master-Cheat-Sheet.md) — full explanations, from basics
 📋 [Observability Commands Table](Observability/Observability-Commands-Table.md) — quick reference
+
+📅 Day-by-day notes (with screenshots): [Day 73](Observability/day-73-notes.md) · [Day 74](Observability/day-74-notes.md) · [Day 75](Observability/day-75-notes.md) · [Day 76](Observability/day-76-notes.md) · [Day 77](Observability/day-77-notes.md)
 
 **Location:** `Observability/`
 
