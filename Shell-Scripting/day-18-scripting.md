@@ -74,7 +74,7 @@ Output:
 
 ## Screenshot
 
-![Task 1 - Functions](./1-functions.png)
+![Task 1 - Functions](screenshots/day-18/1-functions.png)
 
 ---
 
@@ -128,7 +128,7 @@ Functions make scripts cleaner and reusable.
 
 ## Screenshot
 
-![Task 2 - Disk Memory Check](./2-disk-memory-check.png)
+![Task 2 - Disk Memory Check](screenshots/day-18/2-disk-memory-check.png)
 
 ---
 
@@ -206,7 +206,7 @@ With pipefail, pipeline failure is detected.
 
 ## Screenshot
 
-![Task 3 - Strict Mode Output](./3-strict-mode-output.png)
+![Task 3 - Strict Mode Output](screenshots/day-18/3-strict-mode-output.png)
 
 ---
 
@@ -278,7 +278,7 @@ Outside Function: Rohit
 
 ## Screenshot
 
-![Task 4 - Local Variable Demo](./4-local-variable-demo.png)
+![Task 4 - Local Variable Demo](screenshots/day-18/4-local-variable-demo.png)
 
 ---
 
@@ -375,7 +375,7 @@ It uses functions to keep the script clean and reusable.
 
 ## Screenshot
 
-![Task 5 - System Info Report](./5-system-info-report.png)
+![Task 5 - System Info Report](screenshots/day-18/5-system-info-report.png)
 
 ---
 

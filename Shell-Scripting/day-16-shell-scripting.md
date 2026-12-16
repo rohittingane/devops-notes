@@ -67,7 +67,7 @@ chmod +x hello.sh
 
 ## Output
 
-![First Shell Script](Screenshots/01-first-shell-script.png)
+![First Shell Script](screenshots/day-16/01-first-shell-script.png)
 
 ---
 
@@ -178,7 +178,7 @@ chmod +x variables.sh
 
 ## Output
 
-![Variables Script](Screenshots/02-variables-script.png)
+![Variables Script](screenshots/day-16/02-variables-script.png)
 
 ---
 
@@ -242,7 +242,7 @@ chmod +x greet.sh
 
 ## Output
 
-![User Input](Screenshots/03-user-input-read.png)
+![User Input](screenshots/day-16/03-user-input-read.png)
 
 ---
 
@@ -350,7 +350,7 @@ chmod +x file_check.sh
 
 ## Output
 
-![If Else and File Check](Screenshots/04-if-else-file-check.png)
+![If Else and File Check](screenshots/day-16/04-if-else-file-check.png)
 
 ---
 
@@ -439,7 +439,7 @@ chmod +x server_check.sh
 
 ## Output
 
-![Server Check Script](Screenshots/05-server-check-script.png)
+![Server Check Script](screenshots/day-16/05-server-check-script.png)
 
 ---
 

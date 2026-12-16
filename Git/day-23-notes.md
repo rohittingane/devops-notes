@@ -165,11 +165,11 @@ git branch -d feature-2
 
 ### Screenshots
 
-![Branching Commands](Screenshots/1.%20Branching%20Commands.png)
+![Branching Commands](screenshots/day-23/1.%20Branching%20Commands.png)
 
-![Branching Commands](Screenshots/1.2%20Branching%20Commands.png)
+![Branching Commands](screenshots/day-23/1.2%20Branching%20Commands.png)
 
-![Branching Commands](Screenshots/1.3%20Branching%20Commands.png)
+![Branching Commands](screenshots/day-23/1.3%20Branching%20Commands.png)
 
 ---
 
@@ -215,9 +215,9 @@ origin → My GitHub repository
 
 ### Screenshots
 
-![Push to GitHub Branches](Screenshots/task-2.1-push-to-github-branches.png)
+![Push to GitHub Branches](screenshots/day-23/task-2.1-push-to-github-branches.png)
 
-![Push to GitHub Branches](Screenshots/task-2-push-to-github-branches.png)
+![Push to GitHub Branches](screenshots/day-23/task-2-push-to-github-branches.png)
 
 **upstream**
 
@@ -279,11 +279,11 @@ git pull origin master
 
 ### Screenshots
 
-![Git Pull from GitHub](Screenshots/task-3.1-git-pull-from-github.png)
+![Git Pull from GitHub](screenshots/day-23/task-3.1-git-pull-from-github.png)
 
-![Git Pull from GitHub](Screenshots/task-3.2-git-pull-from-github.png)
+![Git Pull from GitHub](screenshots/day-23/task-3.2-git-pull-from-github.png)
 
-![Git Pull from GitHub](Screenshots/task-3-git-pull-from-github.png)
+![Git Pull from GitHub](screenshots/day-23/task-3-git-pull-from-github.png)
 
 ---
 
@@ -356,11 +356,11 @@ upstream → Original repository
 
 ### Screenshots
 
-![Fork Clone Verification](Screenshots/task-5.1-fork-clone-verification.png)
+![Fork Clone Verification](screenshots/day-23/task-5.1-fork-clone-verification.png)
 
-![Clone Public Repository](Screenshots/task-4-clone-public-repository.png)
+![Clone Public Repository](screenshots/day-23/task-4-clone-public-repository.png)
 
-![Fork Clone Verification](Screenshots/task-5-fork-clone-verification.png)
+![Fork Clone Verification](screenshots/day-23/task-5-fork-clone-verification.png)
 
 ---
 

@@ -30,7 +30,7 @@ After switching, all administrative commands can be executed without using `sudo
 
 ### 📸 Output
 
-![Root User](Screenshots/01-root-user.png.png)
+![Root User](screenshots/day-13/01-root-user.png.png)
 
 ---
 
@@ -74,7 +74,7 @@ These commands verify whether any Physical Volumes, Volume Groups, or Logical Vo
 
 ### 📸 Output
 
-![Current Storage Check](Screenshots/02-current-storage-check.png.png)
+![Current Storage Check](screenshots/day-13/02-current-storage-check.png.png)
 
 ---
 
@@ -96,7 +96,7 @@ Created a new EBS volume in the same Availability Zone as the EC2 instance.
 
 ### 📸 Output
 
-![EBS Volume Created](Screenshots/03-ebs-volume-created.png.png)
+![EBS Volume Created](screenshots/day-13/03-ebs-volume-created.png.png)
 
 ---
 
@@ -118,7 +118,7 @@ Selected the running EC2 instance and attached the EBS volume using `/dev/sdf`.
 
 ### 📸 Output
 
-![Attaching EBS Volume](Screenshots/04-attaching-ebs-volume.png.png)
+![Attaching EBS Volume](screenshots/day-13/04-attaching-ebs-volume.png.png)
 
 ---
 
@@ -150,7 +150,7 @@ The newly attached disks appeared as:
 
 ### 📸 Output
 
-![lsblk After Volume Attachment](Screenshots/05-lsblk-after-volume-attachment.png.png)
+![lsblk After Volume Attachment](screenshots/day-13/05-lsblk-after-volume-attachment.png.png)
 
 ---
 
@@ -182,7 +182,7 @@ Each attached EBS volume was initialized using `pvcreate`.
 
 ### 📸 Output
 
-![Physical Volume Created](Screenshots/06-physical-volume-created.png.png)
+![Physical Volume Created](screenshots/day-13/06-physical-volume-created.png.png)
 
 ---
 
@@ -214,7 +214,7 @@ Combined two Physical Volumes into one Volume Group named `rohit_vg`.
 
 ### 📸 Output
 
-![Volume Group Created](Screenshots/07-volume-group-created.png.png)
+![Volume Group Created](screenshots/day-13/07-volume-group-created.png.png)
 
 ---
 
@@ -246,7 +246,7 @@ Allocated 15GB from the Volume Group.
 
 ### 📸 Output
 
-![Logical Volume Created](Screenshots/08-logical-volume-created.png.png)
+![Logical Volume Created](screenshots/day-13/08-logical-volume-created.png.png)
 
 ---
 
@@ -286,7 +286,7 @@ Formatted using EXT4, mounted it, and verified using `df -h`.
 
 ### 📸 Output
 
-![Logical Volume Mounted](Screenshots/09-logical-volume-mounted.png.png)
+![Logical Volume Mounted](screenshots/day-13/09-logical-volume-mounted.png.png)
 
 ---
 
@@ -326,7 +326,7 @@ Created a directory and confirmed it exists.
 
 ### 📸 Output
 
-![Logical Volume Verification](Screenshots/10-logical-volume-verification.png.png)
+![Logical Volume Verification](screenshots/day-13/10-logical-volume-verification.png.png)
 
 
 ---
@@ -363,7 +363,7 @@ Extended the Logical Volume by 200MB and resized the EXT4 filesystem online.
 
 ### 📸 Output
 
-![Logical Volume Extended](Screenshots/11-logical-volume-extended-200mb.png.png)
+![Logical Volume Extended](screenshots/day-13/11-logical-volume-extended-200mb.png.png)
 
 ---
 

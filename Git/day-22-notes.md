@@ -96,7 +96,7 @@ user.email=your-email@example.com
 
 📸 **Screenshot**
 
-![Git Install & Config](screenshots/01-git-install-config.png)
+![Git Install & Config](screenshots/day-22/01-git-install-config.png)
 
 ---
 
@@ -136,7 +136,7 @@ payment-service/   (with Git) → every developer's change is tracked
 
 📸 **Screenshot**
 
-![Create Git Repository](screenshots/02-create-git-repository.png)
+![Create Git Repository](screenshots/day-22/02-create-git-repository.png)
 
 ---
 
@@ -189,11 +189,11 @@ git log --oneline
 
 📸 **Screenshots**
 
-![Git Commands Documentation](screenshots/03-git-commands-documentation.png)
+![Git Commands Documentation](screenshots/day-22/03-git-commands-documentation.png)
 
-![Git Commands Documentation Part 1](screenshots/03.1-git-commands-documentation.png)
+![Git Commands Documentation Part 1](screenshots/day-22/03.1-git-commands-documentation.png)
 
-![Git Commands Documentation Part 2](screenshots/03.2-git-commands-documentation.png)
+![Git Commands Documentation Part 2](screenshots/day-22/03.2-git-commands-documentation.png)
 
 ---
 
@@ -223,7 +223,7 @@ git log
 
 📸 **Screenshot**
 
-![Stage & Commit History](screenshots/04-git-stage-commit-history.png)
+![Stage & Commit History](screenshots/day-22/04-git-stage-commit-history.png)
 
 ---
 
@@ -241,7 +241,7 @@ git log --oneline
 
 📸 **Screenshot**
 
-![Build Commit History](screenshots/05-build-commit-history.png)
+![Build Commit History](screenshots/day-22/05-build-commit-history.png)
 
 ---
 

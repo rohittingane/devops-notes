@@ -25,7 +25,7 @@ Verified installation:
 gh --version
 ```
 
-![gh version](Screenshots/day26-task1-gh-version.png)
+![gh version](screenshots/day-26/day26-task1-gh-version.png)
 
 ## Authentication
 
@@ -47,7 +47,7 @@ Checked active GitHub user:
 gh api user
 ```
 
-![gh auth status](Screenshots/day26-task1-auth-status.png)
+![gh auth status](screenshots/day-26/day26-task1-auth-status.png)
 
 ## Authentication Methods Supported by gh
 
@@ -79,7 +79,7 @@ This command:
 - Added a README file
 - Automatically cloned the repository locally
 
-![repo created](Screenshots/day26-task2-repo-created.png)
+![repo created](screenshots/day-26/day26-task2-repo-created.png)
 
 ## View Repository Details
 
@@ -117,7 +117,7 @@ Deleted repository:
 gh repo delete gh-cli-demo --yes
 ```
 
-![repo deleted](Screenshots/day26-task2-delete-repo.png)
+![repo deleted](screenshots/day-26/day26-task2-delete-repo.png)
 
 ---
 
@@ -157,7 +157,7 @@ Verified:
 gh issue list --repo rohittingane/devops-git-practice
 ```
 
-![issues flow](Screenshots/day26-task3-issues-flow.png)
+![issues flow](screenshots/day-26/day26-task3-issues-flow.png)
 
 ## How can gh issue be used in automation?
 
@@ -201,7 +201,7 @@ gh pr create \
   --body "Created this pull request using GitHub CLI from terminal."
 ```
 
-![pr created](Screenshots/day26-task4-create-pr-view.png)
+![pr created](screenshots/day-26/day26-task4-create-pr-view.png)
 
 ## List Pull Requests
 
@@ -231,7 +231,7 @@ Verified:
 gh pr list --repo rohittingane/devops-git-practice
 ```
 
-![pr merged](Screenshots/day26-task4-merge-pr.png)
+![pr merged](screenshots/day-26/day26-task4-merge-pr.png)
 
 ## Supported Merge Methods
 
@@ -278,7 +278,7 @@ Used public repository: `cli/cli`
 gh run list --repo cli/cli
 ```
 
-![workflow list](Screenshots/day26-task5-workflow-list.png)
+![workflow list](screenshots/day-26/day26-task5-workflow-list.png)
 
 Learned:
 - Workflow status
@@ -293,7 +293,7 @@ Learned:
 gh run view 30117722104 --repo cli/cli
 ```
 
-![workflow view](Screenshots/day26-task5-workflow-view.png)
+![workflow view](screenshots/day-26/day26-task5-workflow-view.png)
 
 Checked:
 - Workflow name

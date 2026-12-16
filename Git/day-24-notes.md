@@ -23,11 +23,11 @@ I created a new branch, added some commits to it, and then merged it back into t
 
 **Screenshots:**
 
-![Fast Forward Merge](Screenshots/1-fast-forward-merge.png)
-![Merge Commit](Screenshots/2-merge-commit.png)
-![Log History](Screenshots/3-log-history.png)
-![Conflict Setup](Screenshots/4-conflict-setup.png)
-![Merge Conflict Resolved](Screenshots/5-merge-conflict-resolved.png)
+![Fast Forward Merge](screenshots/day-24/1-fast-forward-merge.png)
+![Merge Commit](screenshots/day-24/2-merge-commit.png)
+![Log History](screenshots/day-24/3-log-history.png)
+![Conflict Setup](screenshots/day-24/4-conflict-setup.png)
+![Merge Conflict Resolved](screenshots/day-24/5-merge-conflict-resolved.png)
 
 **Q&A (Notes):**
 
@@ -58,8 +58,8 @@ I created a branch, added a few commits, then added another commit to the main b
 
 **Screenshots:**
 
-![Rebase Process](Screenshots/1-rebase-process.png)
-![Rebase vs Merge Graph](Screenshots/2-rebase-vs-merge-graph.png)
+![Rebase Process](screenshots/day-24/1-rebase-process.png)
+![Rebase vs Merge Graph](screenshots/day-24/2-rebase-vs-merge-graph.png)
 
 **Q&A (Notes):**
 
@@ -92,9 +92,9 @@ I made several small commits (like fixing typos, small formatting changes) on on
 
 **Screenshots:**
 
-![Squash Merge Process](Screenshots/1-squash-merge-process.png)
-![Squash vs Regular Comparison](Screenshots/2-squash-vs-regular-comparison.png)
-![Final Log Comparison](Screenshots/3-final-log-comparison.png)
+![Squash Merge Process](screenshots/day-24/1-squash-merge-process.png)
+![Squash vs Regular Comparison](screenshots/day-24/2-squash-vs-regular-comparison.png)
+![Final Log Comparison](screenshots/day-24/3-final-log-comparison.png)
 
 **Q&A (Notes):**
 
@@ -124,8 +124,8 @@ I started editing a file but didn't save (commit) my work, then tried to switch 
 
 **Screenshots:**
 
-![Stash Basic Workflow](Screenshots/1-stash-basic-workflow.png)
-![Multiple Stash Apply vs Pop](Screenshots/2-multiple-stash-apply-vs-pop.png)
+![Stash Basic Workflow](screenshots/day-24/1-stash-basic-workflow.png)
+![Multiple Stash Apply vs Pop](screenshots/day-24/2-multiple-stash-apply-vs-pop.png)
 
 **Q&A (Notes):**
 
@@ -153,7 +153,7 @@ I made 3 separate commits on one branch (each fixing a different bug). Instead o
 **Screenshots:**
 
 ![Cherry Pick Conflict](Screenshots/1-cherry-pick-conflict.png)
-![Cherry Pick Resolved and Verified](Screenshots/2-cherry-pick-resolved-verified.png)
+![Cherry Pick Resolved and Verified](screenshots/day-24/2-cherry-pick-resolved-verified.png)
 
 **Q&A (Notes):**
 

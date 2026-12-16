@@ -29,7 +29,7 @@ Commit A
 
 Screenshot:
 
-![Commits A B C](screenshots/01-commits-a-b-c.png)
+![Commits A B C](screenshots/day-25/01-commits-a-b-c.png)
 
 ---
 
@@ -59,7 +59,7 @@ Observation:
 
 Screenshot:
 
-![Git reset soft](screenshots/02-git-reset-soft.png)
+![Git reset soft](screenshots/day-25/02-git-reset-soft.png)
 
 Use Case:
 Use soft reset when:
@@ -95,7 +95,7 @@ Observation:
 
 Screenshot:
 
-![Git reset mixed](screenshots/03-git-reset-mixed.png)
+![Git reset mixed](screenshots/day-25/03-git-reset-mixed.png)
 
 Use Case:
 Use mixed reset when:
@@ -128,7 +128,7 @@ Observation:
 
 Screenshot:
 
-![Git reset hard](screenshots/04-git-reset-hard.png)
+![Git reset hard](screenshots/day-25/04-git-reset-hard.png)
 
 Important:
 `git reset --hard` is destructive because it permanently removes changes.
@@ -158,7 +158,7 @@ Commit X
 
 Screenshot:
 
-![Commits X Y Z](screenshots/05-commits-x-y-z.png)
+![Commits X Y Z](screenshots/day-25/05-commits-x-y-z.png)
 
 ## Reverting Commit Y
 
@@ -189,7 +189,7 @@ Observation:
 
 Screenshot:
 
-![Git revert commit Y](screenshots/06-git-revert-commit-y.png)
+![Git revert commit Y](screenshots/day-25/06-git-revert-commit-y.png)
 
 ## After Revert History
 
@@ -202,7 +202,7 @@ Commit X
 
 Screenshot:
 
-![Revert history](screenshots/07-revert-history.png)
+![Revert history](screenshots/day-25/07-revert-history.png)
 
 ---
 
