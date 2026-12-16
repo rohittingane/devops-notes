@@ -286,7 +286,7 @@ The `.` means:
 
 Docker looks for the Dockerfile and application files in this directory.
 
-![Single-stage image build](Screenshots/day35-task1-single-stage-build.png)
+![Single-stage image build](screenshots/day-35/day35-task1-single-stage-build.png)
 
 ---
 
@@ -304,7 +304,7 @@ Result:
 day35-node-single:v1 → 1.1 GB
 ```
 
-![Single-stage image size](Screenshots/day35-task1-single-stage-build-size.png)
+![Single-stage image size](screenshots/day-35/day35-task1-single-stage-build-size.png)
 
 ---
 
@@ -507,7 +507,7 @@ This is one of the main benefits of Multi-Stage Builds.
 docker build -t day35-node-multi:v1 .
 ```
 
-![Multi-stage image build](Screenshots/day35-task2-multistage-build.png)
+![Multi-stage image build](screenshots/day-35/day35-task2-multistage-build.png)
 
 ### Check Size
 
@@ -528,7 +528,7 @@ Single-stage → 1.1 GB
 Multi-stage  → 136 MB
 ```
 
-![Multi-stage image size](Screenshots/day35-task2-multistage-build-size.png)
+![Multi-stage image size](screenshots/day-35/day35-task2-multistage-build-size.png)
 
 ---
 
@@ -652,9 +652,9 @@ docker push
 Docker Hub
 ```
 
-![Docker login, tag & push](Screenshots/day35-task3-dockerhub-push-pull.png)
+![Docker login, tag & push](screenshots/day-35/day35-task3-dockerhub-push-pull.png)
 
-![Docker Hub repository](Screenshots/day35-task3-dockerhub-repository.png)
+![Docker Hub repository](screenshots/day-35/day35-task3-dockerhub-repository.png)
 
 ---
 
@@ -672,7 +672,7 @@ Optimized Node.js app using a multi-stage Docker build with Alpine.
 
 A repository description explains what the image is used for.
 
-![Repository description](Screenshots/day35-task4-repository-description.png)
+![Repository description](screenshots/day-35/day35-task4-repository-description.png)
 
 ---
 
@@ -717,7 +717,7 @@ sha256:df40f2b1...
 
 Unlike a tag, the digest identifies the exact image content.
 
-![v1 tag details](Screenshots/day35-task4-v1-tag-details.png)
+![v1 tag details](screenshots/day-35/day35-task4-v1-tag-details.png)
 
 ---
 
@@ -743,7 +743,7 @@ Result:
 Status: Image is up to date for rtingane2611/day35-node-multi:v1
 ```
 
-![Pull v1 success](Screenshots/day35-task4-pull-v1-success.png)
+![Pull v1 success](screenshots/day-35/day35-task4-pull-v1-success.png)
 
 ---
 
@@ -804,7 +804,7 @@ We focused on:
 4. Avoid latest
 ```
 
-![Dockerfile before optimization](Screenshots/day35-task5-before-optimization.png)
+![Dockerfile before optimization](screenshots/day-35/day35-task5-before-optimization.png)
 
 ---
 
@@ -1073,7 +1073,7 @@ Image size:
 day35-node-best:v1 → 136 MB
 ```
 
-![Optimized image build](Screenshots/day35-task5-optimized-image-build.png)
+![Optimized image build](screenshots/day-35/day35-task5-optimized-image-build.png)
 
 ---
 
@@ -1165,7 +1165,7 @@ appuser
 Node.js application
 ```
 
-![Final verification - non-root user](Screenshots/day35-task5-final-verification.png)
+![Final verification - non-root user](screenshots/day-35/day35-task5-final-verification.png)
 
 ---
 
@@ -1183,7 +1183,7 @@ Hello from Day 35 - Multi-Stage Docker Build!
 
 This confirms that the application still works after applying the security and optimization changes.
 
-![Application response](Screenshots/day35-task5-app-response.png)
+![Application response](screenshots/day-35/day35-task5-app-response.png)
 
 ---
 

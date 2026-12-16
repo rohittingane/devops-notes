@@ -45,7 +45,7 @@ docker exec -it <container-name> bash
 
 **Important distinction:** `docker attach` is different — it connects you to the container's *original* main process. If you exit from an `attach` session, you kill that main process, and the whole container stops. For day-to-day poking around, `exec` is the safer choice.
 
-![docker-run-detached-and-exec-practice](Screenshots/docker-run-detached-and-exec-practice.png)
+![docker-run-detached-and-exec-practice](screenshots/day-37/docker-run-detached-and-exec-practice.png)
 
 ---
 
@@ -58,7 +58,7 @@ Not always! This confused me at first, so it's worth explaining clearly.
 
 The rule of thumb: ask *"was this program supposed to keep running forever, or was it supposed to do a task and stop?"* — that tells you whether `Exited (0)` is good or bad news.
 
-![docker-run-exit-behavior-and-logs-verification](Screenshots/docker-run-exit-behavior-and-logs-verification.png)
+![docker-run-exit-behavior-and-logs-verification](screenshots/day-37/docker-run-exit-behavior-and-logs-verification.png)
 
 ---
 
@@ -75,7 +75,7 @@ docker container prune  # delete ALL stopped containers at once
 - `docker ps` on its own only shows **running** containers. Adding `-a` shows everything, including stopped ones — this trips up a lot of beginners who think their container "disappeared."
 - `docker rm` removes a **container** (an instance). `docker rmi` removes an **image** (the template). These are two different things, and you can't remove an image with `docker rm`, or a container with `docker rmi` — Docker will give you a "no such image/container" error if you mix them up.
 
-![docker-stop-rm-rmi-practice](Screenshots/docker-stop-rm-rmi-practice.png)
+![docker-stop-rm-rmi-practice](screenshots/day-37/docker-stop-rm-rmi-practice.png)
 
 ---
 
@@ -110,7 +110,7 @@ docker build -t dockerfile-practice .
 - `-t dockerfile-practice` — tags (names) the resulting image.
 - `.` — tells Docker "look for the Dockerfile in the current folder, and use this folder as the build context."
 
-![dockerfile-from-scratch-build-with-caching](Screenshots/dockerfile-from-scratch-build-with-caching.png)
+![dockerfile-from-scratch-build-with-caching](screenshots/day-37/dockerfile-from-scratch-build-with-caching.png)
 
 ---
 
@@ -172,7 +172,7 @@ Here, `python app.py` **still ran**, no matter what we typed after the image nam
 
 Imagine a **database backup tool** image whose only job is to run `pg_dump` (a backup command). If it uses `CMD`, then anyone who accidentally runs `docker run backup-tool bash` will silently skip the backup entirely — no error, no warning, the backup just never happens. If it uses `ENTRYPOINT` instead, the backup command is locked in and always runs, protecting the container's core purpose from being accidentally bypassed. This is exactly why official images like `postgres` and `nginx` use `ENTRYPOINT` for their core process.
 
-![entrypoint-non-override-behavior-proof](Screenshots/entrypoint-non-override-behavior-proof.png)
+![entrypoint-non-override-behavior-proof](screenshots/day-37/entrypoint-non-override-behavior-proof.png)
 
 ---
 
@@ -193,7 +193,7 @@ docker rmi dockerfile-practice:v1
 
 Removing one tag only removes that *label* — as long as another tag (`latest`) still points to the same image, the actual image data stays on disk. Only when the **last** tag pointing to an image is removed does Docker actually delete the underlying data. This matters in real projects: keeping versioned tags like `v1`, `v2` lets you roll back to an older, known-working version if a new build has a bug.
 
-![docker-tag-versioning-same-image-id](Screenshots/docker-tag-versioning-same-image-id.png)
+![docker-tag-versioning-same-image-id](screenshots/day-37/docker-tag-versioning-same-image-id.png)
 
 ---
 
@@ -231,8 +231,8 @@ cat /data/test.txt   # still shows "hello from volume"
 
 This is exactly how a real database container (like Postgres) avoids losing all its data every time it restarts.
 
-![named-volume-create-and-write-test](Screenshots/named-volume-create-and-write-test.png)
-![named-volume-persistence-proof-new-container](Screenshots/named-volume-persistence-proof-new-container.png)
+![named-volume-create-and-write-test](screenshots/day-37/named-volume-create-and-write-test.png)
+![named-volume-persistence-proof-new-container](screenshots/day-37/named-volume-persistence-proof-new-container.png)
 
 ---
 
@@ -255,7 +255,7 @@ If you're actively writing code, a bind mount lets you edit files on your own co
 
 We created a file *inside* the container, then exited (without deleting the container) — and the file instantly appeared in the normal folder on the host, with no copying step needed.
 
-![bind-mount-two-way-sync-proof](Screenshots/bind-mount-two-way-sync-proof.png)
+![bind-mount-two-way-sync-proof](screenshots/day-37/bind-mount-two-way-sync-proof.png)
 
 ---
 
@@ -285,7 +285,7 @@ PING container2 (172.19.0.3)
 
 `container1` found `container2` just by name — Docker automatically resolved it to an IP address behind the scenes. This is exactly the mechanism that lets an app container in Docker Compose connect to a database using something like `DB_HOST: db`.
 
-![custom-network-ping-success-0-packet-loss](Screenshots/custom-network-ping-success-0-packet-loss.png)
+![custom-network-ping-success-0-packet-loss](screenshots/day-37/custom-network-ping-success-0-packet-loss.png)
 
 ---
 
@@ -337,7 +337,7 @@ networks:
 
 **A common beginner mistake:** `volumes:` and `networks:` at the top level must be indented at the **same level as `services:`**, not nested inside a service. Putting them inside `cache:` by mistake makes YAML think they're extra services, which breaks everything.
 
-![multi-container-compose-nginx-redis-file](Screenshots/multi-container-compose-nginx-redis-file.png)
+![multi-container-compose-nginx-redis-file](screenshots/day-37/multi-container-compose-nginx-redis-file.png)
 
 ### Running and testing it
 
@@ -347,11 +347,11 @@ docker compose ps
 docker exec -it redis_cache redis-cli ping   # returns PONG
 ```
 
-![compose-up-both-services-running-redis-pong](Screenshots/compose-up-both-services-running-redis-pong.png)
+![compose-up-both-services-running-redis-pong](screenshots/day-37/compose-up-both-services-running-redis-pong.png)
 
 Visiting `http://<ec2-ip>:8080` in a browser showed the default Nginx welcome page — proof the container was reachable from outside.
 
-![nginx-welcome-page-browser-verification](Screenshots/nginx-welcome-page-browser-verification.png)
+![nginx-welcome-page-browser-verification](screenshots/day-37/nginx-welcome-page-browser-verification.png)
 
 ---
 
@@ -440,8 +440,8 @@ CMD ["python", "app.py"]
 
 For our tiny example (a small `requests` library), the size difference was modest (130MB → 122MB) because installing `requests` doesn't need heavy compilers. But for libraries like `psycopg2` (which needs a C compiler and PostgreSQL dev headers to install), a single-stage image might be 500MB+, while a multi-stage version of the exact same app could be under 150MB — because all those compiler tools never make it into the final image.
 
-![multistage-dockerfile-content-and-build](Screenshots/multistage-dockerfile-content-and-build.png)
-![multistage-build-success-and-size-comparison](Screenshots/multistage-build-success-and-size-comparison.png)
+![multistage-dockerfile-content-and-build](screenshots/day-37/multistage-dockerfile-content-and-build.png)
+![multistage-build-success-and-size-comparison](screenshots/day-37/multistage-build-success-and-size-comparison.png)
 
 ---
 
@@ -457,8 +457,8 @@ docker push rtingane2611/multistage-practice:v1
 - Images pushed to Docker Hub must be tagged in the format `username/repository:tag`.
 - `docker push` uploads the image's layers. Layers that are already common/shared (like the base `python:3.12-slim` layers) are skipped or "mounted" instead of being re-uploaded — this is why the upload can be much faster than the total image size suggests.
 
-![docker-hub-push-multistage-image-success](Screenshots/docker-hub-push-multistage-image-success.png)
-![dockerhub-multistage-repo-live](Screenshots/dockerhub-multistage-repo-live.png)
+![docker-hub-push-multistage-image-success](screenshots/day-37/docker-hub-push-multistage-image-success.png)
+![dockerhub-multistage-repo-live](screenshots/day-37/dockerhub-multistage-repo-live.png)
 
 ---
 
@@ -501,8 +501,8 @@ web_server    Up 15 seconds
 
 `web_server` visibly started a few seconds *after* `redis_cache` was confirmed healthy — exactly the safety guarantee we wanted.
 
-![compose-healthcheck-depends-on-full-file](Screenshots/compose-healthcheck-depends-on-full-file.png)
-![compose-healthcheck-startup-order-proof](Screenshots/compose-healthcheck-startup-order-proof.png)
+![compose-healthcheck-depends-on-full-file](screenshots/day-37/compose-healthcheck-depends-on-full-file.png)
+![compose-healthcheck-startup-order-proof](screenshots/day-37/compose-healthcheck-startup-order-proof.png)
 
 ---
 

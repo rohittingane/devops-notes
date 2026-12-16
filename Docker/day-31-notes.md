@@ -48,7 +48,7 @@ CMD ["echo","Hello Docker"]
 
 Screenshot:
 
-![Dockerfile Content](./Screenshots/day31-01-dockerfile-content.png)
+![Dockerfile Content](screenshots/day-31/day31-01-dockerfile-content.png)
 
 ---
 
@@ -122,11 +122,11 @@ my-ubuntu:v1 Image
 
 Screenshot (build started):
 
-![Docker Build Start](./Screenshots/day31-02-build-start.png)
+![Docker Build Start](screenshots/day-31/day31-02-build-start.png)
 
 Screenshot (build success):
 
-![Docker Build Success](./Screenshots/day31-03-build-success.png)
+![Docker Build Success](screenshots/day-31/day31-03-build-success.png)
 
 ---
 
@@ -140,7 +140,7 @@ docker images
 
 Output:
 
-![Docker Image List](./Screenshots/day31-04-custom-image-list.png)
+![Docker Image List](screenshots/day-31/day31-04-custom-image-list.png)
 
 ---
 
@@ -160,7 +160,7 @@ Hello from my custom image!
 
 Screenshot:
 
-![Container Output](./Screenshots/day31-05-run-custom-image.png)
+![Container Output](screenshots/day-31/day31-05-run-custom-image.png)
 
 ### Important Concept
 
@@ -200,19 +200,19 @@ CMD ["cat","index.html"]
 
 Screenshot (Dockerfile content):
 
-![Task 2 Dockerfile Content](./Screenshots/day31-06-task2-dockerfile-content.png)
+![Task 2 Dockerfile Content](screenshots/day-31/day31-06-task2-dockerfile-content.png)
 
 Screenshot (build success):
 
-![Task 2 Build Success](./Screenshots/day31-07-task2-build-success.png)
+![Task 2 Build Success](screenshots/day-31/day31-07-task2-build-success.png)
 
 Screenshot (output):
 
-![Task 2 Output](./Screenshots/day31-08-task2.webp)
+![Task 2 Output](screenshots/day-31/day31-08-task2.webp)
 
 Screenshot (container status):
 
-![Task 2 Container Output Status](./Screenshots/day31-09-task2-container-output-status.png)
+![Task 2 Container Output Status](screenshots/day-31/day31-09-task2-container-output-status.png)
 
 ---
 
@@ -306,11 +306,11 @@ CMD ["echo","Hello"]
 
 Screenshot (Dockerfile):
 
-![CMD Dockerfile](./Screenshots/day31-11-cmd-dockerfile.png)
+![CMD Dockerfile](screenshots/day-31/day31-11-cmd-dockerfile.png)
 
 Screenshot (build success):
 
-![CMD Build Success](./Screenshots/day31-12-cmd-build-success.png)
+![CMD Build Success](screenshots/day-31/day31-12-cmd-build-success.png)
 
 Run:
 
@@ -334,7 +334,7 @@ Docker replaces CMD.
 
 Screenshot (default vs override):
 
-![CMD Default vs Override](./Screenshots/day31-13-cmd-default-vs-override.png)
+![CMD Default vs Override](screenshots/day-31/day31-13-cmd-default-vs-override.png)
 
 ---
 
@@ -352,11 +352,11 @@ ENTRYPOINT ["echo"]
 
 Screenshot (Dockerfile):
 
-![Entrypoint Dockerfile](./Screenshots/day31-15-entrypoint-dockerfile.png)
+![Entrypoint Dockerfile](screenshots/day-31/day31-15-entrypoint-dockerfile.png)
 
 Screenshot (build success):
 
-![Entrypoint Build Success](./Screenshots/day31-16-entrypoint-build-success.png)
+![Entrypoint Build Success](screenshots/day-31/day31-16-entrypoint-build-success.png)
 
 Run:
 
@@ -374,7 +374,7 @@ Here Docker appends the argument.
 
 Screenshot (output):
 
-![Entrypoint Output](./Screenshots/day31-17-entrypoint-output.png)
+![Entrypoint Output](screenshots/day-31/day31-17-entrypoint-output.png)
 
 ---
 
@@ -467,7 +467,7 @@ Explanation:
 
 Screenshot:
 
-![Nginx Dockerfile](./Screenshots/day31-19-nginx-dockerfile.png)
+![Nginx Dockerfile](screenshots/day-31/day31-19-nginx-dockerfile.png)
 
 ---
 
@@ -481,7 +481,7 @@ docker build -t my-website:v1 .
 
 Screenshot:
 
-![Website Build](./Screenshots/day31-19-website-build-success.png)
+![Website Build](screenshots/day-31/day31-19-website-build-success.png)
 
 ---
 
@@ -501,7 +501,7 @@ docker ps
 
 Screenshot:
 
-![Nginx Container](./Screenshots/day31-20-nginx-container-running.png)
+![Nginx Container](screenshots/day-31/day31-20-nginx-container-running.png)
 
 ---
 
@@ -522,7 +522,7 @@ Day 31 - Dockerfile Practice
 
 Screenshot:
 
-![Website Output](./Screenshots/day31-21-nginx-website-browser.png)
+![Website Output](screenshots/day-31/day31-21-nginx-website-browser.png)
 
 ---
 
@@ -551,7 +551,7 @@ Benefits:
 
 Screenshot:
 
-![Dockerignore](./Screenshots/day31-22-dockerignore-build-cache.png)
+![Dockerignore](screenshots/day-31/day31-22-dockerignore-build-cache.png)
 
 ---
 
@@ -585,7 +585,7 @@ docker build -t cache-demo:v1 .
 
 Screenshot:
 
-![Cache First Build](./Screenshots/day31-23-cache-first-build.png)
+![Cache First Build](screenshots/day-31/day31-23-cache-first-build.png)
 
 ---
 
@@ -607,7 +607,7 @@ Docker rebuilt the changed layer.
 
 Screenshot:
 
-![Cache Break After Change](./Screenshots/day31-24-cache-break-after-change.png)
+![Cache Break After Change](screenshots/day-31/day31-24-cache-break-after-change.png)
 
 ---
 
@@ -627,7 +627,7 @@ Docker reused previous layers.
 
 Screenshot:
 
-![Cache Reuse](./Screenshots/day31-25-cache-reuse.png)
+![Cache Reuse](screenshots/day-31/day31-25-cache-reuse.png)
 
 ---
 

@@ -33,7 +33,7 @@ If this command shows a version number in the output (like `Docker Compose versi
 
 **Screenshot:**
 
-![Compose install verify](Screenshots/task-1-compose-install-verify.png)
+![Compose install verify](screenshots/day-33/task-1-compose-install-verify.png)
 
 ---
 
@@ -76,9 +76,9 @@ Then, typing `localhost:8080` in the browser shows nginx's default welcome page,
 
 **Screenshots:**
 
-![Nginx compose file and up command](Screenshots/day-33-task-2-docker-compose-nginx.png)
+![Nginx compose file and up command](screenshots/day-33/day-33-task-2-docker-compose-nginx.png)
 
-![Nginx browser test](Screenshots/task-2-nginx-compose-browser-test.png)
+![Nginx browser test](screenshots/day-33/task-2-nginx-compose-browser-test.png)
 
 ---
 
@@ -166,22 +166,22 @@ docker compose up
 
 **Screenshots:**
 
-![Docker compose file](Screenshots/task-3-docker-compose-file.png)
+![Docker compose file](screenshots/day-33/task-3-docker-compose-file.png)
 *The YAML file used.*
 
-![WordPress installation setup](Screenshots/task-3-wordpress-installation-setup.png)
+![WordPress installation setup](screenshots/day-33/task-3-wordpress-installation-setup.png)
 *Setup screen.*
 
-![Compose services running](Screenshots/task-3-compose-services-running.png)
+![Compose services running](screenshots/day-33/task-3-compose-services-running.png)
 *Both services running.*
 
-![Compose restarted successfully](Screenshots/task-3-compose-restarted-successfully.png)
+![Compose restarted successfully](screenshots/day-33/task-3-compose-restarted-successfully.png)
 *Working after restart.*
 
-![Volume preserved after down](Screenshots/task-3-volume-preserved-after-down.png)
+![Volume preserved after down](screenshots/day-33/task-3-volume-preserved-after-down.png)
 *Even after down, the volume's data is still there.*
 
-![WordPress data persisted](Screenshots/task-3-wordpress-data-persisted.png)
+![WordPress data persisted](screenshots/day-33/task-3-wordpress-data-persisted.png)
 *After bringing it up again, the previous WordPress data appeared.*
 
 ---
@@ -242,19 +242,19 @@ docker compose down
 
 **Screenshots:**
 
-![Compose up detached and ps](Screenshots/task-4-compose-up-detached-and-ps.png)
+![Compose up detached and ps](screenshots/day-33/task-4-compose-up-detached-and-ps.png)
 *Up with `-d` and the `ps` output.*
 
-![Compose all logs](Screenshots/task-4-compose-all-logs.png)
+![Compose all logs](screenshots/day-33/task-4-compose-all-logs.png)
 *All combined logs.*
 
-![MySQL logs](Screenshots/task-4-mysql-logs.png)
+![MySQL logs](screenshots/day-33/task-4-mysql-logs.png)
 *Only mysql's log.*
 
-![WordPress logs](Screenshots/task-4-wordpress-logs.png)
+![WordPress logs](screenshots/day-33/task-4-wordpress-logs.png)
 *Only wordpress's log.*
 
-![Compose stop down](Screenshots/task-4-compose-stop-down.png)
+![Compose stop down](screenshots/day-33/task-4-compose-stop-down.png)
 *Stop and down commands.*
 
 ---
@@ -307,16 +307,16 @@ Running this starts all services successfully, using the values from `.env`.
 
 **Screenshots:**
 
-![Env file](Screenshots/task-5-env-file.png)
+![Env file](screenshots/day-33/task-5-env-file.png)
 *Content of the `.env` file.*
 
-![Compose env reference](Screenshots/task-5-compose-env-reference.png)
+![Compose env reference](screenshots/day-33/task-5-compose-env-reference.png)
 *Use of `${VARIABLE}` syntax in the compose file.*
 
-![Compose config verification](Screenshots/task-5-compose-config-verification.png)
+![Compose config verification](screenshots/day-33/task-5-compose-config-verification.png)
 *Output of `docker compose config`.*
 
-![Env compose running](Screenshots/task-5-env-compose-running.png)
+![Env compose running](screenshots/day-33/task-5-env-compose-running.png)
 *Proof that the app ran successfully with `.env`.*
 
 ---

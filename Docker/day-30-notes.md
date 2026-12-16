@@ -136,7 +136,7 @@ docker.io/library/alpine:latest
 
 ### Screenshot
 
-![Pull Docker Images](Screenshots/day30-01-pull-docker-images.png)
+![Pull Docker Images](screenshots/day-30/day30-01-pull-docker-images.png)
 
 ---
 
@@ -166,7 +166,7 @@ nginx:latest    161MB
 
 ### Screenshot
 
-![List Docker Images](Screenshots/day30-02-list-docker-images.png)
+![List Docker Images](screenshots/day-30/day30-02-list-docker-images.png)
 
 ---
 
@@ -193,7 +193,7 @@ Docker image inspect provides:
 
 ### Screenshot
 
-![Inspect Docker Image](Screenshots/day30-03-inspect-nginx-image.png)
+![Inspect Docker Image](screenshots/day-30/day30-03-inspect-nginx-image.png)
 
 ---
 
@@ -226,7 +226,7 @@ docker rmi ubuntu
 
 ### Screenshot
 
-![Remove Docker Image](Screenshots/day30-04-remove-ubuntu-image.png)
+![Remove Docker Image](screenshots/day-30/day30-04-remove-ubuntu-image.png)
 
 ---
 
@@ -289,7 +289,7 @@ Final Image
 
 ### Screenshot
 
-![Image History Nginx](Screenshots/day30-05-image-history-nginx.png)
+![Image History Nginx](screenshots/day-30/day30-05-image-history-nginx.png)
 
 ---
 
@@ -305,7 +305,7 @@ docker create --name lifecycle-test nginx
 
 Status: `Created`
 
-![Create Container](Screenshots/day30-06-container-create.png)
+![Create Container](screenshots/day-30/day30-06-container-create.png)
 
 While experimenting, tried creating a container with a name that was already in use, which produced an error:
 
@@ -313,7 +313,7 @@ While experimenting, tried creating a container with a name that was already in 
 docker: Error response from daemon: Conflict. The container name "/lifecycle-test" is already in use
 ```
 
-![Container Create Error](Screenshots/day30-06-container-create-error.png)
+![Container Create Error](screenshots/day-30/day30-06-container-create-error.png)
 
 ## Start Container
 
@@ -323,7 +323,7 @@ docker start lifecycle-test
 
 Status: `Up and Running`
 
-![Start Container](Screenshots/day30-07-container-start.png)
+![Start Container](screenshots/day-30/day30-07-container-start.png)
 
 ## Pause Container
 
@@ -333,7 +333,7 @@ docker pause lifecycle-test
 
 Status: `Up (Paused)`
 
-![Pause Container](Screenshots/day30-08-container-pause.png)
+![Pause Container](screenshots/day-30/day30-08-container-pause.png)
 
 ## Unpause Container
 
@@ -343,7 +343,7 @@ docker unpause lifecycle-test
 
 Status: `Running`
 
-![Unpause Container](Screenshots/day30-09-container-unpause.png)
+![Unpause Container](screenshots/day-30/day30-09-container-unpause.png)
 
 ## Stop Container
 
@@ -353,7 +353,7 @@ docker stop lifecycle-test
 
 Status: `Exited`
 
-![Stop Container](Screenshots/day30-10-container-stop.png)
+![Stop Container](screenshots/day-30/day30-10-container-stop.png)
 
 ## Restart Container
 
@@ -363,7 +363,7 @@ docker restart lifecycle-test
 
 Status: `Running`
 
-![Restart Container](Screenshots/day30-11-container-restart.png)
+![Restart Container](screenshots/day-30/day30-11-container-restart.png)
 
 ## Kill Container
 
@@ -373,7 +373,7 @@ docker kill lifecycle-test
 
 Status: `Exited (137)`
 
-![Kill Container](Screenshots/day30-12-container-kill.png)
+![Kill Container](screenshots/day-30/day30-12-container-kill.png)
 
 ## Remove Container
 
@@ -383,7 +383,7 @@ docker rm lifecycle-test
 
 Container removed successfully.
 
-![Remove Container](Screenshots/day30-13-container-remove.png)
+![Remove Container](screenshots/day-30/day30-13-container-remove.png)
 
 ---
 
@@ -397,7 +397,7 @@ docker run -d --name nginx-running -p 8080:80 nginx
 
 Started nginx container in detached mode.
 
-![Run Nginx Detached](Screenshots/day30-14-nginx-detached-container.png)
+![Run Nginx Detached](screenshots/day-30/day30-14-nginx-detached-container.png)
 
 ## View Container Logs
 
@@ -411,7 +411,7 @@ Logs show:
 - Configuration process
 - Worker processes
 
-![View Logs](Screenshots/day30-15-container-logs.png)
+![View Logs](screenshots/day-30/day30-15-container-logs.png)
 
 ## Follow Real-Time Logs
 
@@ -434,7 +434,7 @@ ls
 ls /etc/nginx
 ```
 
-![Exec Into Container](Screenshots/day30-17-exec-into-container.png)
+![Exec Into Container](screenshots/day-30/day30-17-exec-into-container.png)
 
 ## Run Single Command Inside Container
 
@@ -451,7 +451,7 @@ mime.types
 nginx.conf
 ```
 
-![Run Single Command](Screenshots/day30-18-exec-single-command.png)
+![Run Single Command](screenshots/day-30/day30-18-exec-single-command.png)
 
 ## Inspect Container
 
@@ -467,7 +467,7 @@ Information found:
 - Mounts
 - Network configuration
 
-![Inspect Container](Screenshots/day30-19-container-inspect.png)
+![Inspect Container](screenshots/day-30/day30-19-container-inspect.png)
 
 ---
 
@@ -481,7 +481,7 @@ docker stop $(docker ps -q)
 
 Stopped all running containers.
 
-![Stop All Containers](Screenshots/day30-23-stop-all-running-containers.png)
+![Stop All Containers](screenshots/day-30/day30-23-stop-all-running-containers.png)
 
 ## Remove Stopped Containers
 
@@ -491,7 +491,7 @@ docker container prune
 
 Removed unused stopped containers.
 
-![Remove Stopped Containers](Screenshots/day30-24-remove-stopped-containers.png)
+![Remove Stopped Containers](screenshots/day-30/day30-24-remove-stopped-containers.png)
 
 ## Remove Unused Images
 
@@ -505,7 +505,7 @@ Output:
 Total reclaimed space: 169.7MB
 ```
 
-![Remove Unused Images](Screenshots/day30-25-remove-unused-images.png)
+![Remove Unused Images](screenshots/day-30/day30-25-remove-unused-images.png)
 
 ## Check Docker Disk Usage
 
@@ -524,7 +524,7 @@ Build Cache     0B
 
 Docker environment cleaned successfully.
 
-![Docker Disk Usage](Screenshots/day30-26-docker-disk-usage.png)
+![Docker Disk Usage](screenshots/day-30/day30-26-docker-disk-usage.png)
 
 ---
 

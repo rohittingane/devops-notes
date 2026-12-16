@@ -75,7 +75,7 @@ day34-compose-advanced/
     └── requirements.txt
 ```
 
-![Flask app running](Screenshots/flask-app-running.png)
+![Flask app running](screenshots/day-34/flask-app-running.png)
 
 ---
 
@@ -99,7 +99,7 @@ EXPOSE 5000
 CMD ["python3", "app.py"]
 ```
 
-![Dockerfile and Flask app setup](Screenshots/01-dockerfile-flask-app-setup.png)
+![Dockerfile and Flask app setup](screenshots/day-34/01-dockerfile-flask-app-setup.png)
 
 ### Explanation
 
@@ -151,7 +151,7 @@ CMD ["python3", "app.py"]
 
 Starts the Flask application.
 
-![Docker image build success](Screenshots/02-docker-image-build-success.png)
+![Docker image build success](screenshots/day-34/02-docker-image-build-success.png)
 
 ---
 
@@ -181,7 +181,7 @@ and start the complete application using:
 docker compose up -d
 ```
 
-![Compose web service configuration](Screenshots/03-compose-web-service.png)
+![Compose web service configuration](screenshots/day-34/03-compose-web-service.png)
 
 ---
 
@@ -215,7 +215,7 @@ retry       healthy
 
 This allows other services to wait until MySQL is actually ready.
 
-![Compose database healthcheck](Screenshots/04-compose-database-healthcheck.png)
+![Compose database healthcheck](screenshots/day-34/04-compose-database-healthcheck.png)
 
 ---
 
@@ -286,11 +286,11 @@ mysql-db      db        Up (healthy)
 redis-cache   cache     Up
 ```
 
-![Docker Compose services running](Screenshots/02-docker-compose-services-running.png)
+![Docker Compose services running](screenshots/day-34/02-docker-compose-services-running.png)
 
-![Flask container running](Screenshots/03-flask-container-running.png)
+![Flask container running](screenshots/day-34/03-flask-container-running.png)
 
-![Flask application test via curl](Screenshots/04-flask-application-test-curl.png)
+![Flask application test via curl](screenshots/day-34/04-flask-application-test-curl.png)
 
 ### Why `docker compose ps`?
 
@@ -328,11 +328,11 @@ MySQL starts again
 
 This is useful for services that should normally remain running.
 
-![Restart always config and healthy](Screenshots/task-3-01-restart-always-config-and-healthy.png)
+![Restart always config and healthy](screenshots/day-34/task-3-01-restart-always-config-and-healthy.png)
 
 I also tested the `on-failure` restart policy for comparison:
 
-![On-failure restart policy config](Screenshots/task-3-05-on-failure-config.png)
+![On-failure restart policy config](screenshots/day-34/task-3-05-on-failure-config.png)
 
 ---
 
@@ -370,9 +370,9 @@ and saw:
 mysql-db ... Exited (137)
 ```
 
-![After kill check](Screenshots/task-3-03-after-kill-check.png)
+![After kill check](screenshots/day-34/task-3-03-after-kill-check.png)
 
-![On-failure policy kill test](Screenshots/task-3-06-on-failure-kill-test.png)
+![On-failure policy kill test](screenshots/day-34/task-3-06-on-failure-kill-test.png)
 
 ### What does `137` mean?
 
@@ -542,9 +542,9 @@ flask-app
 
 were all attached to the same Docker bridge network.
 
-![Named network verified](Screenshots/task-5-02-named-network-verified.png)
+![Named network verified](screenshots/day-34/task-5-02-named-network-verified.png)
 
-![Compose volume and network](Screenshots/05-compose-volume-network.png)
+![Compose volume and network](screenshots/day-34/05-compose-volume-network.png)
 
 ### Why is this useful?
 
@@ -621,9 +621,9 @@ day34-compose-advanced_mysql_data
 day34-mysql-data
 ```
 
-![Compose up with named volume](Screenshots/task-5-04-compose-up-named-volume.png)
+![Compose up with named volume](screenshots/day-34/task-5-04-compose-up-named-volume.png)
 
-![Stack healthy and volume verified](Screenshots/task-5-04-stack-healthy-and-volume-verified.png)
+![Stack healthy and volume verified](screenshots/day-34/task-5-04-stack-healthy-and-volume-verified.png)
 
 ### Important lesson
 
@@ -670,7 +670,7 @@ labels:
   environment: dev
 ```
 
-![Labels verified](Screenshots/task-5-05-labels-verified.png)
+![Labels verified](screenshots/day-34/task-5-05-labels-verified.png)
 
 ---
 
@@ -729,7 +729,7 @@ Bind for 0.0.0.0:5000 failed:
 port is already allocated
 ```
 
-![Scaling port conflict](Screenshots/task-6-01-scaling-port.png)
+![Scaling port conflict](screenshots/day-34/task-6-01-scaling-port.png)
 
 ### Why did this happen?
 
@@ -798,7 +798,7 @@ After modifying the Flask application code, I rebuilt the image and verified the
 docker compose up -d --build
 ```
 
-![Rebuild after code change verified](Screenshots/task-4-03-rebuild-code-change-verified.png)
+![Rebuild after code change verified](screenshots/day-34/task-4-03-rebuild-code-change-verified.png)
 
 ---
 
