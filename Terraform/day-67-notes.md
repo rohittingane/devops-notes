@@ -982,7 +982,6 @@ terraform destroy -var-file="prod.tfvars"
 
 Type `yes`. Expected: `Destroy complete! Resources: 7 destroyed.`
 
-![Destroy prod](Screenshots/48-destroy-prod.png)
 
 **Step 2 – Destroy staging**
 
@@ -991,7 +990,6 @@ terraform workspace select staging
 terraform destroy -var-file="staging.tfvars"
 ```
 
-![Destroy staging](Screenshots/49-destroy-staging.png)
 
 **Step 3 – Destroy dev**
 
@@ -1000,7 +998,6 @@ terraform workspace select dev
 terraform destroy -var-file="dev.tfvars"
 ```
 
-![Destroy dev](Screenshots/50-destroy-dev.png)
 
 **Step 4 – Confirm all states are empty**
 
@@ -1022,7 +1019,6 @@ terraform workspace list
 
 Expected: only `* default` is left.
 
-![Workspaces deleted](Screenshots/51-workspaces-deleted.png)
 
 **Step 6 – Verify in the AWS Console**
 
@@ -1035,9 +1031,7 @@ Check the same region (Stockholm).
 | **EC2 → Security Groups** | `terraweek` | Nothing |
 | **VPC → Internet gateways** | | Only the default VPC's gateway |
 
-![Console VPCs clean](Screenshots/52-console-vpcs-clean.png)
 
-![Console EC2 clean](Screenshots/53-console-ec2-clean.png)
 
 ### Is the AWS account completely clean?
 

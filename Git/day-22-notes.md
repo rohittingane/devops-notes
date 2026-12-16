@@ -251,7 +251,6 @@ A full theory write-up covering Git concepts, workflow, and interview prep, save
 
 📸 **Screenshot**
 
-![Day 22 Notes](screenshots/06-day-22-notes.png)
 
 ---
 

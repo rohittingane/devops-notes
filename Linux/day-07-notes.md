@@ -359,19 +359,18 @@ The troubleshooting approach should always be:
 # Screenshots
 
 ## File System Hierarchy
-![File System Hierarchy](images/filesystem.png)
 
 ## Service Status Check
-![SSH Status](images/ssh-status.png)
+![SSH Status](screenshots/day-07/ssh-status.png)
 
 ## SSH Logs
-![Journal Logs](images/journalctl-ssh.png)
+![Journal Logs](screenshots/day-07/journalctl-ssh.png)
 
 ## High CPU Troubleshooting
-![CPU Check](images/top-ps.png)
+![CPU Check](screenshots/day-07/top-ps.png)
 
 ## File Permission Fix
-![Backup Script](images/backup-permission.png`
+![Backup Script](screenshots/day-07/backup-permission.png)
 
 
 ## Day 07 Completed ✅

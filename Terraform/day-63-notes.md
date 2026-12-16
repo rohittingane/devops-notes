@@ -630,7 +630,6 @@ terraform validate
 ```
 
 <!-- Add this screenshot file, then remove the comment marks around the next line:
-![outputs.tf and validate](Screenshots/task3-01-outputs-tf.png)
 -->
 
 ### Step 2: Plan
@@ -793,7 +792,6 @@ terraform validate
 ```
 
 <!-- Add this screenshot file, then remove the comment marks around the next line:
-![data.tf and validate](Screenshots/task4-01-data-tf.png)
 -->
 
 ### Step 2: Use the data sources in `main.tf`
@@ -1160,8 +1158,6 @@ Also check the AWS console: the `terraweek-dev` instance is **Terminated**, the 
 > Your `.tf` and `.tfvars` files stay on disk. Only the AWS resources are removed.
 
 <!-- Add these screenshot files, then remove the comment marks around the next two lines:
-![destroy complete](Screenshots/task7-02-destroy-complete.png)
-![state is empty](Screenshots/task7-03-state-empty.png)
 -->
 
 ---

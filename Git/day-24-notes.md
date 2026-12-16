@@ -150,9 +150,6 @@ I made 3 separate commits on one branch (each fixing a different bug). Instead o
 
 **Why this matters:** This mirrors real hotfix situations — getting an urgent fix live without waiting for an entire feature to be finished.
 
-**Screenshots:**
-
-![Cherry Pick Conflict](Screenshots/1-cherry-pick-conflict.png)
 ![Cherry Pick Resolved and Verified](screenshots/day-24/2-cherry-pick-resolved-verified.png)
 
 **Q&A (Notes):**

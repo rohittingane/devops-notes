@@ -209,8 +209,6 @@ This `Mountpoint` is the real, physical location on the host machine where the d
 
 ### Screenshots
 
-**Volume created:**
-![task2-volume-created](./Screenshots/task2-volume-created.png)
 
 **Fresh container running with volume attached:**
 ![task2-fresh-container-with-volume](screenshots/day-32/task2-fresh-container-with-volume.png)
@@ -291,8 +289,6 @@ Refreshed the browser (`F5`) — **no container restart needed** — and the upd
 **Browser showing the page (initial, before fix):**
 ![task3-browser-page-initial](screenshots/day-32/task3-browser-page-initial.png)
 
-**Browser showing the clean, fixed page:**
-![task3-browser-page-fixed](./Screenshots/task3-browser-page-fixed.png)
 
 ---
 

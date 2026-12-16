@@ -353,7 +353,6 @@ aws ec2 describe-images \
 
 - The output is one ID starting with `ami-`. In this run: `ami-0ee11497c4eac651d`. **Yours may be different, use your own output.**
 
-![AMI lookup](Screenshots/12-ami-lookup.png)
 
 ### Step 2: Add the EC2 block to `main.tf`
 
@@ -430,7 +429,6 @@ The specified instance type is not eligible for Free Tier.
 - The code is **not wrong**. `validate` and `plan` passed. It is an AWS account rule.
 - Nothing was created, so the bucket and state are safe.
 
-![apply error](Screenshots/16-terraform-apply-error.png)
 
 ### Step 5: Find a Free Tier instance type
 
@@ -450,7 +448,6 @@ In this run the list was: `t8i.micro`, `c7i-flex.large`, `t4g.small`, `t3.micro`
 - It is **x86_64**, the same as our AMI.
 - `t4g.*` types are **ARM (Graviton)**. They will not work with an x86_64 AMI.
 
-![Free Tier instance types](Screenshots/17-free-tier-instance-types.png)
 
 ### Step 6: Change the instance type and apply again
 
@@ -703,9 +700,7 @@ terraform destroy
 
 > Before typing `yes`, check the line says `2 to destroy`. Deleting cannot be undone.
 
-![destroy plan](Screenshots/31-terraform-destroy-plan.png)
 
-![destroy complete](Screenshots/32-terraform-destroy-complete.png)
 
 ### Step 7: Verify in the Console
 
